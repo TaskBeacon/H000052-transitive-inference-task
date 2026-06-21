@@ -1,0 +1,20 @@
+id: H000052
+slug: transitive-inference-task
+title: Transitive Inference Task
+acquisition: behavior
+variant: html
+cognitive_domain:
+  - reasoning
+  - learning
+maturity: draft
+version:
+  release_tag: v0.1.0-dev
+contracts:
+  taps: v0.2.0
+evidence:
+  - references/alignment-matrix.md
+  - references/validation-checklist.md
+maintainer: []
+runtime:
+  profile: web
+short_description: Browser companion for transitive inference, preserving premise-pair training, feedback, probe testing, and criterion summaries.
